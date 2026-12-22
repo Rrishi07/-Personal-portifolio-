@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+<title id="title">Plant leaves illustration for PlantGuard</title><desc id="desc">Botanical close-up illustration of green leaves with subtle vein details.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1d20"/><stop offset="1" stop-color="#173d36"/></linearGradient>
+ <linearGradient id="leaf" x2=".8" y2="1"><stop stop-color="#b5e6a1"/><stop offset=".48" stop-color="#4eaa70"/><stop offset="1" stop-color="#17614e"/></linearGradient>
+ <linearGradient id="leaf2" x2="1" y2="1"><stop stop-color="#d1ef9d"/><stop offset="1" stop-color="#2a805e"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="900" height="700" fill="url(#bg)"/>
+<circle cx="460" cy="340" r="260" fill="#65d69b" opacity=".08" filter="url(#shadow)"/>
+<g stroke="#b7edbd" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+ <path d="M442 650C420 475 340 290 145 102" fill="none"/>
+ <path d="M443 650C480 440 592 260 777 105" fill="none"/>
+ <path d="M445 650C500 485 515 330 480 95" fill="none"/>
+</g>
+<g stroke="#d9f5c4" stroke-opacity=".5" stroke-width="2">
+ <path d="M355 450Q275 365 210 290M326 385Q260 320 195 250M292 330Q235 270 175 210M260 275Q210 220 155 175" fill="none"/>
+ <path d="M520 470Q610 380 695 300M550 405Q630 330 720 245M585 335Q655 270 750 190" fill="none"/>
+ <path d="M465 440Q410 350 390 245M480 370Q455 290 440 205M500 300Q485 220 480 155" fill="none"/>
+</g>
+<g stroke="#163f32" stroke-width="4" stroke-linejoin="round">
+ <path d="M442 650C250 570 75 380 108 120C315 128 464 280 442 650Z" fill="url(#leaf)"/>
+ <path d="M442 650C460 410 600 160 820 85C850 340 680 560 442 650Z" fill="url(#leaf2)"/>
+ <path d="M445 650C330 440 340 180 485 45C620 240 585 485 445 650Z" fill="url(#leaf)"/>
+</g>
+<g fill="none" stroke="#e1f6c7" stroke-opacity=".72" stroke-width="3" stroke-linecap="round">
+ <path d="M442 650C420 475 340 290 145 102"/><path d="M442 650C480 440 592 260 777 105"/><path d="M445 650C500 485 515 330 480 95"/>
+</g>
+<rect x="30" y="30" width="840" height="640" rx="22" fill="none" stroke="#c4f3d1" stroke-opacity=".16"/>
+</svg>

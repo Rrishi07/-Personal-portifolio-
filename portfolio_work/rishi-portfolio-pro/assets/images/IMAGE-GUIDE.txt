@@ -1,0 +1,51 @@
+PORTFOLIO IMAGE GUIDE
+====================
+
+HOUSE RENT MANAGER
+The six genuine Android application screenshots supplied for this project are
+already included as rental-01.jpg through rental-06.jpg. Personal identifiers
+were blurred in the public portfolio copies.
+
+To replace a screenshot, keep the same filename and overwrite the image.
+Use genuine application screenshots only. Do not include real tenant identities,
+email addresses, phone numbers, invite codes, API keys or private records.
+
+PLANTGUARD
+plantguard-01.jpg  Mobile app home / upload screen
+plantguard-02.jpg  Disease diagnosis result screen
+plantguard-03.jpg  Admin dashboard
+plantguard-04.jpg  Dataset or model workflow
+plantguard-leaves.svg is a botanical project-cover illustration, not an app screenshot.
+
+DIGITAL CAMPUS
+campus-01.jpg  Login / role selection
+campus-02.jpg  Student dashboard
+campus-03.jpg  Teacher assignment management
+campus-04.jpg  Course materials
+campus-05.jpg  Admin interface
+campus-06.jpg  Mobile responsive view
+
+HOW TO ADD OR LINK AN IMAGE
+1. Put the image in this assets/images folder.
+2. Use the exact filename listed above.
+3. In js/main.js, find the relevant project entry and its shots array.
+4. Add an item in this format: ['your-image.jpg', 'A clear caption describing the screen'].
+5. Refresh the website. The gallery loads images from assets/images automatically.
+
+PlantGuard cover and case study reference image:
+- plantguard-leaf-disease.webp — supplied pepper leaf disease reference image. Keep this filename so it appears on the PlantGuard project card and in its case study gallery.
+
+
+DIGITAL CAMPUS (KTS) images added in this update:
+- kts-logo.jpg — KTS logo used on the project cover and gallery.
+- kts-login.jpg — portal login screen.
+- kts-admin-dashboard.jpg — administrator dashboard.
+- kts-user-registration.jpg — user registration screen (temporary password value blurred).
+- kts-activities.jpg — activity feed.
+- kts-announcements.jpg — announcements page.
+- kts-billing.jpg — billing overview.
+- kts-settings.jpg — settings page.
+- kts-api-endpoints.jpg — API endpoint documentation.
+- kts-api-schemas.jpg — API schemas documentation.
+
+House Rent Manager project cover logo: house-rent-manager-logo.jpg (shown on the project card front). Replace this file to change the cover image.
