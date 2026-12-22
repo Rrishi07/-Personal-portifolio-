@@ -16,6 +16,12 @@ rishi-portfolio-pro/
 ├── README.md
 ├── css/style.css
 ├── js/main.js
+├── js/admin.js
+├── js/supabase-config.js
+├── supabase/
+│   ├── schema.sql
+│   ├── page-editor-migration.sql
+│   └── certificate-portal-migration.sql
 └── assets/images/
 ```
 
@@ -29,7 +35,7 @@ rishi-portfolio-pro/
 
 ## Deployment
 
-For GitHub Pages, push the contents of this folder to the intended repository and enable Pages from the `main` branch (root). This is a static site and does not require a server-side runtime.
+For GitHub Pages, upload the contents of this folder to the root of `https://github.com/Rrishi07/-Personal-portifolio-`. In Settings → Pages, choose Deploy from a branch, branch `main`, folder `/(root)`. Expected site URL: `https://rrishi07.github.io/-Personal-portifolio-/`. This is a static site and does not require a server-side runtime.
 
 
 Digital Campus case study includes selected KTS portal screenshots and backend API documentation. The KTS logo is used on the project cover. A visible temporary password in the supplied registration screenshot has been blurred.

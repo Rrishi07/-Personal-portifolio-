@@ -7,3 +7,4 @@ window.PORTFOLIO_SUPABASE_CONFIG = {
   url: 'https://dcgbhcofspabcovmskbs.supabase.co',
   anonKey: 'sb_publishable_gAKWZf_E5jWV9wtPWysakQ_Xje6c95t'
 };
+
