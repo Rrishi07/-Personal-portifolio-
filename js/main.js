@@ -64,7 +64,7 @@ const caseStudies = {
     features:['Flutter mobile application for the user-facing experience.','Image-based plant disease diagnosis pipeline with an integrated DeiT-Tiny model.','React and TypeScript administration console.','FastAPI backend connecting application workflows and services.','Dataset preparation, augmentation and diagnosis-pipeline testing.'],
     tech:['Flutter','React','TypeScript','FastAPI','Supabase','PostgreSQL','DeiT-Tiny'],
     contribution:'My work included dataset preparation and augmentation, AI model integration, testing the diagnosis pipeline and supporting integration across the application components.',
-    shots:[['plantguard-leaf-disease.webp','Plant disease reference image — pepper leaf with dark lesions and yellow halos'],['plantguard-01.jpg','Mobile app — home / upload screen'],['plantguard-02.jpg','Diagnosis result screen'],['plantguard-03.jpg','Admin dashboard'],['plantguard-04.jpg','Model or dataset workflow']]
+    shots:[['plantguard-leaf-disease.webp','Plant disease reference image — pepper leaf with dark lesions and yellow halos']]
   },
   rental: {
     eyebrow:'INDEPENDENT SOLO PROJECT · ANDROID', title:'House Rent Manager', subtitle:'Offline-first rental administration for property owners',
@@ -83,6 +83,16 @@ const caseStudies = {
     tech:['React','Vite','FastAPI','SQLAlchemy','PostgreSQL','JWT','bcrypt'],
     contribution:'The project work described includes frontend and backend platform development, role-based workflows, authentication, assignment features and course-material handling.',
     shots:[['kts-logo.jpg','Kathmandu Technical School — project identity'],['kts-login.jpg','Portal sign-in — role-based access entry'],['kts-admin-dashboard.jpg','Administrator dashboard — student and teacher overview'],['kts-user-registration.jpg','User registration — teacher and student account setup'],['kts-activities.jpg','Activities — student and teacher activity feed'],['kts-announcements.jpg','Announcements — notices, examinations and activities'],['kts-billing.jpg','Billing — fee overview and invoice records'],['kts-settings.jpg','Settings — security, notifications and permissions'],['kts-api-endpoints.jpg','Backend API — endpoint documentation'],['kts-api-schemas.jpg','Backend API — request and response schemas']]
+  }
+  ,
+  'nepal-electricity': {
+    eyebrow:'DATA ANALYSIS · PYTHON', title:'Nepal Electricity Analysis', subtitle:'Hydropower trends and annual generation, 2000–2024',
+    overview:'A data analysis project using 25 annual records from 2000 to 2024 to examine Nepal hydropower trends, annual generation, year-over-year growth and period averages.',
+    purpose:'The analysis organises annual hydropower observations into a clean dataset and uses visualisations to make long-term trends and changes easier to interpret.',
+    features:['Prepared and checked 25 annual records covering 2000–2024.','Analysed the hydropower trend and annual generation.','Calculated and visualised year-over-year growth.','Compared average values across periods.','Created four charts to communicate the findings.'],
+    tech:['Python','Pandas','NumPy','Matplotlib','Excel','Pytest'],
+    contribution:'Analysed the dataset and produced visualisations for hydropower trends, annual generation, year-over-year growth and period averages. The analysed metric increased from 1.62 to 11.00 (+579.01%) across the period.',
+    shots:[['nepal-electricity/hydropower_trend.png','Hydropower trend across 2000–2024'],['nepal-electricity/annual_generation.png','Annual hydropower generation'],['nepal-electricity/year_over_year_growth.png','Year-over-year hydropower growth'],['nepal-electricity/period_average.png','Hydropower period averages']]
   }
 };
 const modal = document.querySelector('#project-modal');
@@ -103,7 +113,7 @@ function openCaseStudy(key, trigger) {
   const tech = document.querySelector('#modal-tech');
   tech.replaceChildren(...data.tech.map(item => { const tag=document.createElement('span'); tag.textContent=item; return tag; }));
   const gallery = document.querySelector('#modal-gallery');
-  gallery.replaceChildren(...data.shots.map(([filename,caption],index) => { const slot=document.createElement('figure'); slot.className='gallery-slot'; const img=document.createElement('img'); img.src=`assets/images/${filename}`; img.alt=caption; img.loading='lazy'; const figcaption=document.createElement('figcaption'); const strong=document.createElement('strong'); strong.textContent=`Screen ${String(index+1).padStart(2,'0')}`; const small=document.createElement('small'); small.textContent=caption; figcaption.append(strong,small); slot.append(img,figcaption); img.addEventListener('error',()=>{ img.remove(); slot.classList.add('gallery-placeholder'); }); return slot; }));
+  gallery.replaceChildren(...data.shots.map(([filename,caption],index) => { const slot=document.createElement('figure'); slot.className='gallery-slot'; const img=document.createElement('img'); img.src=new URL(`assets/images/${filename}`, document.baseURI).href; img.alt=caption; img.loading='lazy'; const figcaption=document.createElement('figcaption'); const strong=document.createElement('strong'); strong.textContent=`Screen ${String(index+1).padStart(2,'0')}`; const small=document.createElement('small'); small.textContent=caption; figcaption.append(strong,small); slot.append(img,figcaption); img.addEventListener('error',()=>{ img.remove(); slot.classList.add('gallery-placeholder'); }); return slot; }));
   modal.hidden = false; modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; closeModal?.focus();
 }
 function hideCaseStudy() { if (!modal) return; modal.hidden=true; modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; lastProjectTrigger?.focus(); }
