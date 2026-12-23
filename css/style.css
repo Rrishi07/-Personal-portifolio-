@@ -126,3 +126,20 @@ body{background:var(--bg);color:var(--text);line-height:1.72}
   object-position: center;
 }
 .nepal-art .art-corner { z-index: 2; }
+
+
+/* Text-first project listing: project artwork is shown only inside Explore project galleries. */
+.project-list .project-art {
+  display: none !important;
+}
+.project-list .project-featured {
+  display: block !important;
+}
+.project-list .project-featured .project-content {
+  padding: 30px !important;
+}
+@media (max-width: 650px) {
+  .project-list .project-featured .project-content {
+    padding: 22px !important;
+  }
+}
